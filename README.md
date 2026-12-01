@@ -28,7 +28,7 @@ A Python-based data analytics project that generates, cleans, analyzes, and visu
 
 ```bash
 # 1. Clone or navigate to the project
-cd sales-analytics-project
+cd retail-sales-analytics
 
 # 2. Install dependencies
 pip install -r requirements.txt
@@ -88,7 +88,7 @@ Open `web_dashboard/index.html` in any modern browser for an interactive explora
 ## Recommendations
 
 1. Focus on the Electronics category – the highest revenue contributor
-2. Target the Young Adult segment (25–34) – the highest spending group
-3. Optimize Sunday promotions – identified as a peak shopping day
+2. Target the Middle Age (35–49) and Young Adult (25–34) segments – the top revenue-driving groups
+3. Run targeted Sunday promotions to lift the lowest-performing day of the week
 4. Consider a 15% discount strategy for optimal revenue balance
 5. Improve customer satisfaction in lower-rated products (current average: 3.69/5.0)

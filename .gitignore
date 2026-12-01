@@ -10,7 +10,7 @@ logs/
 data/*.csv  # Optional: if you don't want raw/cleaned data committed
 
 # Visualization outputs (charts are generated, not source)
-visualizations/charts/
+# visualizations/charts/  # Tracked so PNG charts get pushed to GitHub
 
 # VS Code
 .vscode/
