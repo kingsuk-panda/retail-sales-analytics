@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+*.pyw
+venv/
+.env/
+
+# Data & Logs
+logs/
+data/*.csv  # Optional: if you don't want raw/cleaned data committed
+
+# Visualization outputs (charts are generated, not source)
+visualizations/charts/
+
+# VS Code
+.vscode/
+
+# OS
+.DS_Store
